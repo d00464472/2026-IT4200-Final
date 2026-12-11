@@ -61,3 +61,7 @@ Patch
 
 Minor Release
 - Added a GET /health endpoint to check application availability. Incremented the minor version.
+
+## 4: Unit Tests
+
+- Created test/test_bug_and_health.py Added 5 new tests. Tested Bug endpoint, Pokemon types, count, and health endpoint. Ran the pytest test suite.
