@@ -73,3 +73,27 @@ Minor Release
 ## 6: Update GitHub Workflow
 
 - Updated the existing GitHub workflow to trigger on version tags. Added a release job that depends on the test job. Configured releases to only be created when a version tag is pushed. Configured permissions to allow GitHub actions to create releases. Automated GitHub release creation and release notes. Implemented continuous delivery by requiring tests to pass before releasing a new version.
+
+### 7: Dockerfile
+
+- Created a Dockerfile using the Python 3.12 slim base image. Configured the working directory and installed the required dependencies. Configured the container to run the Flask application on port 8000.
+
+#### Build and Run Docker Container
+
+```bash
+docker build -t pokemon-api:1.1.1 .
+docker run -d --name pokemon-api -p 8000:8000 pokemon-api:1.1.1
+```
+
+#### Test the Container
+
+```bash
+curl http://localhost:8000/health
+```
+
+#### Stop and Remove the Container
+
+```bash
+docker stop pokemon-api
+docker rm pokemon-api
+```
