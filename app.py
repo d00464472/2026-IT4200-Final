@@ -213,6 +213,10 @@ def add_pokemon():
     POKEMON.append(pokemon)
     return jsonify(pokemon), 201
 
+@app.route("/health", methods=["GET"])
+def health():
+    return jsonify({"status": "healthy"}), 200
+
 
 if __name__ == "__main__":
     app.run(debug=True, host="0.0.0.0", port=8000)

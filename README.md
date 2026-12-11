@@ -40,6 +40,7 @@ pytest
 | GET | `/areas/<region>` | One region and its towns |
 | GET | `/random` | A random Pokemon |
 | GET | `/battle?first=<id>&second=<id>` | Compare two Pokemon by stat total |
+| GET | `/health` | Check application health |
 | POST | `/pokemon` | Add a Pokemon |
 
 
@@ -55,4 +56,8 @@ pytest
 
 ## 3: More Semantic Versioning
 
+Patch
 - Fixed Pokemon type filtering to include secondary types. Fixed Bug type endpoint to use the right dictionary key. Fixed Pokemon name searches to be case insensitive. Ran the unit tests to verify the bug fixes. Incremented the patch version.
+
+Minor Release
+- Added a GET /health endpoint to check application availability. Incremented the minor version.
