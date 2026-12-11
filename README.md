@@ -1,4 +1,4 @@
-# IT4200 Final
+# Pokemon API Project
 
 A small Flask API that returns Pokemon data as JSON.
 
