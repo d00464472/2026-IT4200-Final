@@ -52,3 +52,7 @@ pytest
 ## 2: Semantic Versioning
 
 - Created an annotated git tag of 1.0.0 to represent the initial release of the Pokemon API. Pushed the version tag to GitHub.
+
+## 3: More Semantic Versioning
+
+- Fixed Pokemon type filtering to include secondary types. Fixed Bug type endpoint to use the right dictionary key. Fixed Pokemon name searches to be case insensitive. Ran the unit tests to verify the bug fixes. Incremented the patch version.
