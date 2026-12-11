@@ -65,3 +65,7 @@ Minor Release
 ## 4: Unit Tests
 
 - Created test/test_bug_and_health.py Added 5 new tests. Tested Bug endpoint, Pokemon types, count, and health endpoint. Ran the pytest test suite.
+
+## 5: GitHub Workflow
+
+- Created .github/workflows/main.yml. Configured GitHub actions to run on pushes and pull requests to main. Configured the workflow to use an Ubuntu runner with Python 3.12. Added a step to install dependencies from requirements.txt. Added a step to automatically run the pytest test suite. Implemented continuous integration to automaticaly test code changes.
