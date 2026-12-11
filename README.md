@@ -1,4 +1,4 @@
-# IT4200 Pokemon API Final
+# IT4200 Pokemon API Final Project
 
 A small Flask API that returns Pokemon data as JSON.
 
@@ -41,3 +41,10 @@ pytest
 | GET | `/random` | A random Pokemon |
 | GET | `/battle?first=<id>&second=<id>` | Compare two Pokemon by stat total |
 | POST | `/pokemon` | Add a Pokemon |
+
+
+## Final Exam Tasks
+
+## 1: Merge Conflict
+
+- Created a branch called 'update-readme', changed the README project title on both that branch and main, merged to create a merge conflict and resolved it by combining both titles. Committed the resolved merge.
