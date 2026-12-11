@@ -48,3 +48,7 @@ pytest
 ## 1: Merge Conflict
 
 - Created a branch called 'update-readme', changed the README project title on both that branch and main, merged to create a merge conflict and resolved it by combining both titles. Committed the resolved merge.
+
+## 2: Semantic Versioning
+
+- Created an annotated git tag of 1.0.0 to represent the initial release of the Pokemon API. Pushed the version tag to GitHub.
