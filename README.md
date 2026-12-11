@@ -69,3 +69,7 @@ Minor Release
 ## 5: GitHub Workflow
 
 - Created .github/workflows/main.yml. Configured GitHub actions to run on pushes and pull requests to main. Configured the workflow to use an Ubuntu runner with Python 3.12. Added a step to install dependencies from requirements.txt. Added a step to automatically run the pytest test suite. Implemented continuous integration to automaticaly test code changes.
+
+## 6: Update GitHub Workflow
+
+- Updated the existing GitHub workflow to trigger on version tags. Added a release job that depends on the test job. Configured releases to only be created when a version tag is pushed. Configured permissions to allow GitHub actions to create releases. Automated GitHub release creation and release notes. Implemented continuous delivery by requiring tests to pass before releasing a new version.
